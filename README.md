@@ -11,6 +11,7 @@ Tenho vivência prática no desenvolvimento de projetos voltados para software e
 - **C**
 - **JavaScript (JS)**
 - **TypeScript (TS)**
+- **KERNEL**
 
 ## Áreas de atuação
 - Desenvolvimento de scripts e automações
