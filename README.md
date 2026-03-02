@@ -8,7 +8,7 @@ Tenho vivência prática no desenvolvimento de projetos voltados para software e
 - **Python**
 - **Lua**
 - **C++**
-- **C**
+- **C#**
 - **JavaScript (JS)**
 - **TypeScript (TS)**
 - **KERNEL**
