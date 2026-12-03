@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Olá, eu sou Luis Gustavo
+#  Olá, eu sou Luis Gustavo
 
 **Desenvolvedor focado em automação, performance e soluções personalizadas**
 
@@ -11,13 +11,13 @@
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
 Sou desenvolvedor com experiência na criação de **scripts, ferramentas e soluções personalizadas**, com foco em performance, automação e resolução de problemas.
 
 Tenho vivência prática no desenvolvimento de projetos voltados para software e ambientes de jogos, incluindo automações, modding, utilitários e estudos técnicos de baixo nível.
 
-## 🛠️ Tecnologias e linguagens
+##  Tecnologias e linguagens
 
 - **Python**
 - **Lua**
@@ -27,13 +27,13 @@ Tenho vivência prática no desenvolvimento de projetos voltados para software e
 - **TypeScript (TS)**
 - **Estudos relacionados a kernel e sistemas de baixo nível**
 
-## ⚙️ Experiência com kernel
+##  Experiência com kernel
 
 Tenho interesse e experiência de estudo em conceitos relacionados ao **kernel** e ao funcionamento interno dos sistemas operacionais. Esses estudos fazem parte da minha exploração de temas de baixo nível, incluindo o comportamento de aplicações e a interação entre software e sistema.
 
 Esse contato amplia minha compreensão sobre como os sistemas funcionam além da camada de aplicação e complementa meu interesse por performance, otimização e resolução de problemas técnicos. Sigo aprofundando esses conhecimentos por meio de estudos e projetos práticos.
 
-## 🎯 Áreas de atuação
+##  Áreas de atuação
 
 - Desenvolvimento de scripts e automações
 - Criação de ferramentas personalizadas
@@ -41,15 +41,15 @@ Esse contato amplia minha compreensão sobre como os sistemas funcionam além da
 - Projetos para jogos, incluindo modding, automação e utilitários
 - Estudos em engenharia reversa e comportamento de aplicações
 
-## 📈 Objetivo
+##  Objetivo
 
 Busco evoluir continuamente como desenvolvedor, criando projetos sólidos, escaláveis e com boas práticas. Também quero expandir meus conhecimentos em desenvolvimento back-end, arquitetura e performance.
 
-## 📂 Projetos
+##  Projetos
 
 > Em breve estarei publicando projetos e estudos práticos aqui no GitHub para compor meu portfólio.
 
-## 📫 Contato
+##  Contato
 
 - **GitHub:** [LuisGLMatheus](https://github.com/LuisGLMatheus)
 - **LinkedIn:** [Luis Gustavo](https://www.linkedin.com/in/luisgustavoliramatheus/)
